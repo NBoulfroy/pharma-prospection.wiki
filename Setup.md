@@ -1,5 +1,3 @@
-# Website set up #
-
 Please execute this SQL scripts to setup the website on your server.
 
 ### Person table ###
