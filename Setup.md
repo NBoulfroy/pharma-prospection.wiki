@@ -52,3 +52,11 @@ INSERT INTO `car`(`id`, `power_id`, `numberPlate`) VALUES
 INSERT INTO `profile`(`id`, `person_id`, `car_id`, `lastName`, `firstName`, `mobilePhoneNumber`, `phoneNumber`) VALUES 
 (1, 2, 1, 'SILVERLIGHT', 'Bill', '0646581978', '0148963349');
 ```
+
+### Parameter table ###
+
+```
+INSERT INTO parameter (`id`, `designation`, `value`) VALUES
+(1, 'night', '80.00'),
+(2, 'meal', '29.00');
+```
