@@ -1,3 +1,24 @@
+## Linux ##
+
+Setup the application with:
+
+```
+composer install
+```
+
+When composer will finish the download of all dependencies, *Composer* will ask you to give the database information to can use this one with Doctrine.
+
+After this, enter this commands:
+
+```
+Doctrine:database:create
+Doctrine:schema:update --force
+```
+
+Now, the installation is finished. Please read the "Data insertion" section to have a functional application like during the demonstration on YouTube.
+
+## Data insertion ##
+
 Please execute this SQL scripts to setup the website on your server.
 
 ### Person table ###
@@ -9,6 +30,7 @@ INSERT INTO `person` (`id`, `username`, `username_canonical`, `email`, `email_ca
 (3, 'PP-0003', 'pp-0003', 'michel@osef.com', 'michel@osef.com', 1, NULL, '$2y$13$wruSCguoqKzbNj6xwi3jTu.VUHt4X6USLhs4GEU0aHBFQvREOJyfC', '2018-01-28 14:29:25', NULL, NULL, 'a:1:{i:0;s:15:\"ROLE_ACCOUNTANT\";}'),
 (4, 'PP-0004', 'pp-0004', 'charles@osef.com', 'charles@osef.com', 1, NULL, '$2y$13$f5Wt2gaMmuU9BSMhMD6RCO0ovKwJrDRtk81LYJjwa5JYz8h.C3ze.', '2018-01-28 14:29:35', NULL, NULL, 'a:1:{i:0;s:15:\"ROLE_SUPERVISOR\";}');
 ```
+The password for all accounts is : $PiD19!a
 
 ### Power table ###
 
